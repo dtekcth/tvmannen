@@ -1,4 +1,4 @@
-FROM ghcr.io/astral-sh/uv:python3.11-trixie@sha256:a655c27a7f9ca39371974b64677948c94fd897cfcc6716dd43398449017a077c
+FROM ghcr.io/astral-sh/uv:python3.11-trixie@sha256:25c07615395595449d0a3916cbfda45959bc8930587f50b80418dd5c02c2c7ec
 
 RUN mkdir /src
 WORKDIR /src
